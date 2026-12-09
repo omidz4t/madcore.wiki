@@ -1,5 +1,3 @@
-# webxdc: at least 200 times more interesting than Web3 :) 
-
 webxdc combines secure chat-messaging and web tech to provide fertile ground for
 a decentralized secure web app eco-system without servers, coins or chains. 
 

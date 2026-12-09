@@ -1,5 +1,3 @@
-# Madcore Wiki
-
 Welcome to the **madcore** documentation wiki — an experimental fork of [chatmail/core](https://github.com/chatmail/core).
 
 > [!WARNING]

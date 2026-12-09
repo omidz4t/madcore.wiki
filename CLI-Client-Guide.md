@@ -1,5 +1,3 @@
-# CLI Client Guide
-
 ## Installing Rust and Cargo
 
 To download and install the official compiler for the Rust programming language and the Cargo package manager, run:

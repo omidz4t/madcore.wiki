@@ -1,5 +1,3 @@
-# Standards used in chatmail core
-
 Some of the standards chatmail is based on:
 
 Tasks                            | Standards

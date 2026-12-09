@@ -1,5 +1,3 @@
-# Releasing a new version of chatmail core
-
 For example, to release version 1.116.0 of the core, do the following steps.
 
 1. Resolve all [blocker issues](https://github.com/chatmail/core/labels/blocker).

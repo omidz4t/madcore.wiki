@@ -1,5 +1,3 @@
-# Contributing to chatmail core
-
 ## Bug reports
 
 If you found a bug, [report it on GitHub](https://github.com/chatmail/core/issues).

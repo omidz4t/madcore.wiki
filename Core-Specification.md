@@ -1,5 +1,3 @@
-# Chatmail Specification
-
 Version: 0.37.0
 Status:  In-progress 
 Format:  [Semantic Line Breaks](https://sembr.org/)

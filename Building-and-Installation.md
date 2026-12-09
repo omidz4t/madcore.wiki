@@ -1,5 +1,3 @@
-# Building & Installation
-
 ## Installing libdeltachat system-wide
 
 ```sh

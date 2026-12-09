@@ -1,5 +1,3 @@
-# Language Bindings (SDKs) & Frontend Projects
-
 ## Language Bindings
 
 Language bindings in this repository live under [`sdk/`](https://github.com/omidz4t/madcore/tree/main/sdk):

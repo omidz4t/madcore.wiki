@@ -1,5 +1,3 @@
-# Development & Testing
-
 ## Running Tests and Building C FFI
 
 ```sh
